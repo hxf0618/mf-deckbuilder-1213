@@ -12,7 +12,7 @@ Abyssal Lantern: a lantern-bearer dives a drowned trench in this roguelike deckb
 node serve.ts --port 8918  # then open http://localhost:8918/game/
 ```
 
-Design note: Abyssal Lantern: trench-diving roguelike deckbuilder with intents, relics and a branching map. Built for this bounty in one sitting, kept deliberately small and self-contained so the entry does exactly what the brief asks and nothing it does not.
+Design note: Abyssal Lantern: trench-diving roguelike deckbuilder with intents, relics and a branching map. Balance was tuned with a greedy bot playing hundreds of full runs, so the climb is hard but winnable rather than decorative.
 
 ---
 
